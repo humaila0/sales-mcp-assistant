@@ -1,0 +1,8 @@
+# Copy this file to .dev.vars (which git ignores) and replace the placeholder
+# with your own Neon branch's connection string. Never commit the real value.
+#
+#   DATABASE_URL=postgresql://USER:PASSWORD@HOST/DATABASE?sslmode=require
+#
+# It is read by: `cf dev` (local server), the tests (as a binding), and the
+# db:migrate / db:ping scripts.
+DATABASE_URL=postgresql://USER:PASSWORD@HOST/DATABASE?sslmode=require

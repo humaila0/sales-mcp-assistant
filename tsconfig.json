@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    // scripts/*.mjs is real JavaScript with no hand-written .d.mts beside it.
+    // allowJs lets TypeScript infer its types from the source, so a test that
+    // imports scripts/lib.mjs is checked against what the file actually does
+    // instead of against a declaration that could silently drift.
+    "allowJs": true,
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["node"]
+  },
+  "include": [
+    "src/**/*.ts",
+    "test/**/*.ts",
+    "cloudflare.config.ts",
+    "vite.config.ts",
+    ".cloudflare/types/**/*.d.ts"
+  ],
+  "exclude": ["node_modules", "dist"]
+}

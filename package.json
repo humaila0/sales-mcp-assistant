@@ -1,0 +1,36 @@
+{
+  "name": "sales-mcp-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Business Inventory & Sales MCP Assistant: six read-only tools over Neon Postgres on Cloudflare Workers.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "cf dev",
+    "build": "cf build",
+    "test": "vitest run",
+    "typecheck": "cf workers types && tsc",
+    "deploy": "cf deploy",
+    "db:ping": "node scripts/ping-db.mjs",
+    "db:migrate": "node scripts/migrate.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "agents": "0.34.1",
+    "pg": "^8.23.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0",
+    "@cloudflare/vitest-plugin": "1.10.4",
+    "@modelcontextprotocol/client": "2.4.0",
+    "@types/node": "24.19.4",
+    "@types/pg": "^8.23.1",
+    "cf": "^1.1.0",
+    "typescript": "7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "4.1.12"
+  }
+}
